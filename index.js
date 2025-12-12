@@ -1,8 +1,6 @@
 const express = require("express")
-const cors = require("cors")
 const app = express()
-app.use(cors());  // <-- IMPORTANT
-app.use(express.json());
+
 const {initializeDatabase} = require("./db/db.connect");
 const fs = require("fs");
 const Movie = require("./models/movie.models");
